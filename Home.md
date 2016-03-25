@@ -25,7 +25,8 @@ Sputnik reports analyses of code in GitHub, so it needs to have an access to you
 
 
 #### Detect GitHub repositories
-Go to http://sputnik.ci/app, press Sync Repos to see list of all your GitHub repositories. Then select all you want to use Sputnik with:
+Go to http://sputnik.ci/app, press Sync Repos to see list of all your GitHub repositories. 
+Then select all you want to use Sputnik with:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-30.png)
 
 #### Check projects to be analyzed
