@@ -4,7 +4,7 @@ This tutorial shows how to configure and use Sputnik in a few simple steps.
     * [Login to Sputnik with GitHub account](#login-to-sputnik-with-github-account)
     * [Authorize Sputnik to use your GitHub account](#authorize-sputnik-to-use-your-github-account)
     * [Detect and select GitHub repositories](#detect-and-select-github-repositories)
-  * [Configure repository settings] (#configure repository-settings)
+  * [Configure repository settings] (#configure-repository-settings)
     * [Select static analysis tools](#select-static-analysis-tools)
   * [Configure CI service](#configure-ci-service)
     * [Travis-CI](#travis-ci)
