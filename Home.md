@@ -3,8 +3,7 @@ This tutorial shows how to configure and use Sputnik in a few simple steps.
   * [Configure Sputnik with GitHub account](#configure-sputnik-with-github-account)
     * [Login to Sputnik with GitHub account](#login-to-sputnik-with-github-account)
     * [Authorize Sputnik to use your GitHub account](#authorize-sputnik-to-use-your-github-account)
-    * [Detect GitHub repositories](#detect-github-repositories)
-    * [Check projects to be analyzed](#check-projects-to-be-analyzed)
+    * [Detect and select GitHub repositories](#detect-and-select-github-repositories)
   * [Configure repository settings] (#configure repository-settings)
     * [Select static analysis tools](#select-static-analysis-tools)
   * [Configure CI service](#configure-ci-service)
@@ -23,18 +22,13 @@ Go to http://sputnik.ci to log into Sputnik with GitHub account:
 Sputnik reports analyses of code in GitHub, so it needs to have an access to your GitHub account:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-20.png)
 
-
-#### Detect GitHub repositories
+#### Detect and select GitHub repositories
 Go to http://sputnik.ci/app, press Sync Repos to list your GitHub repositories. Then select projects you want to use Sputnik with:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-30.png)
 
-#### Check projects to be analyzed
-Now check all projects that you'd like to use Sputnik
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_03_2_mark_repos.png)
-
 ### Configure repository settings
 #### Select static analysis tools
-For a selected project you can select tools that will be applied in the code analysis:
+For a selected project you can choose tools that will be applied in the code analysis:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_03_3a_project_settings.png)
 
 
