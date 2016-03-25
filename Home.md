@@ -5,6 +5,7 @@ This tutorial shows how to configure and use Sputnik in a few simple steps.
     * [Authorize Sputnik to use your GitHub account](#authorize-sputnik-to-use-your-github-account)
     * [Detect and select GitHub repositories](#detect-and-select-github-repositories)
   * [Configure repository settings] (#configure-repository-settings)
+    * [Choose build tool](#choose-build-tool)
     * [Select static analysis tools](#select-static-analysis-tools)
   * [Configure CI service](#configure-ci-service)
     * [Travis-CI](#travis-ci)
@@ -27,6 +28,9 @@ Go to http://sputnik.ci/app, press Sync Repos to list your GitHub repositories. 
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-30.png)
 
 ### Configure repository settings
+When configuring project settings for the first time  you'll be asked to select the build tool used in your project:
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-40.png)
+
 #### Select static analysis tools
 For a selected project you can choose tools that will be applied in the code analysis:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_03_3a_project_settings.png)
