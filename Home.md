@@ -1,1 +1,1 @@
-Welcome to the sputnik-ci wiki!
+# Welcome to the Sputnik CI wiki!
