@@ -1,0 +1,3 @@
+## Privacy
+
+## Terms of use
