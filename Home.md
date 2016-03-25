@@ -16,7 +16,8 @@ This tutorial shows how to configure and use Sputnik in a few simple steps.
 
 #### Login to Sputnik with GitHub account
 Go to http://sputnik.ci to log into Sputnik with GitHub account:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_01_v2_login_with_github.png)
+
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-10.png)
 
 #### Authorize Sputnik to use your GitHub account
 Sputnik reports of code analyses in GitHub, so it needs to have an access to your GitHub account.
