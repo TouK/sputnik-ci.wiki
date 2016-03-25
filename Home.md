@@ -28,20 +28,17 @@ Go to http://sputnik.ci/app, press Sync Repos to list your GitHub repositories. 
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-30.png)
 
 ### Configure repository settings
-When configuring project settings for the first time  you'll be asked to select the build tool used in your project:
+Once you choose a project you'll be asked to choose build tool, CI service and static analysis tools.
+#### Choose build tool
+Sputnik supports projects built with Maven or Gradle:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-40.png)
 
-#### Select static analysis tools
-For a selected project you can choose tools that will be applied in the code analysis:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_03_3a_project_settings.png)
-
-
-### Configure CI service
-#### Travis-CI
+#### Configure CI service
+##### Travis-CI
 First, make sure the projects that have been checked in Sputnik are also selected in Travis-CI:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_05_travis_repos.png)
 
-Then configure the project so it is built when on pull request
+Then configure the project so it is built on pull request
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_06_travis_pull_request.png)
 
 Finally take [.travis.yml](https://raw.githubusercontent.com/TouK/sputnik-test/master/.travis.yml), replace your api_key and add the file to your project root directory
@@ -55,6 +52,12 @@ Enable **Permissive building of fork pull requests** in CircleCI project setting
 
 
 Finally add [circle.yml](https://raw.githubusercontent.com/TouK/sputnik-test/master/circle.yml) to your project root directory.
+
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-50.png)
+
+#### Select static analysis tools
+For a selected project you can choose tools that will be applied in the code analysis:
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_03_3a_project_settings.png)
 
 Build Project and read Sputnik report
 ---------------------------------------
