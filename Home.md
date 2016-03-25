@@ -20,7 +20,7 @@ Go to http://sputnik.ci to log into Sputnik with GitHub account:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-10.png)
 
 #### Authorize Sputnik to use your GitHub account
-Sputnik reports analyses of your code in GitHub, so it needs to have an access to your GitHub account.
+Sputnik reports analyses of code in GitHub, so it needs to have an access to your GitHub account:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-20.png)
 
 
