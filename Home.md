@@ -1,5 +1,5 @@
 Sputnik supports Java, Groovy and Scala projects build with Maven or Gradle.
-This tutorial shows how to configure and use Sputnik in a few short steps.
+This tutorial shows how to configure and use Sputnik in a few simple steps.
   * [Configure Sputnik with GitHub account](#configure-sputnik-with-github-account)
     * [Login to Sputnik with GitHub account](#login-to-sputnik-with-github-account)
     * [Authorize Sputnik to use your GitHub account](#authorize-sputnik-to-use-your-github-account)
