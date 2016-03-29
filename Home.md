@@ -44,7 +44,7 @@ Then configure the project so it is built on pull request
 Finally add [.travis.yml](https://raw.githubusercontent.com/TouK/sputnik-test/master/.travis.yml) to your project root directory.
 
 #### CircleCI
-Make sure the projects that have been checked in Sputnik are also selected in Circle-CI:
+Got to https://circleci.com/add-projects and make sure the projects that have been checked in Sputnik are also selected in Circle-CI:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_80.png)
 
 Enable **Permissive building of fork pull requests** in CircleCI project settings (Tweaks --> Experimental Settings)
