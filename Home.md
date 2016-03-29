@@ -65,7 +65,7 @@ If any Sputnik rule - i.e. Checkstyle, PMD, FindBugs, Scalastyle, CodeNarc etc. 
 ![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_55.png)
 and receive email notifications.
 
-When Sputnik does not detect any further violations you should expect to see summary:
+When Sputnik does not detect any further violations you should expect to see such a summary:
 ![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_60.png)
 
 All reports are also available in Sputnik:
