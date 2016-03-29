@@ -41,7 +41,7 @@ First, make sure the projects that have been checked in Sputnik are also selecte
 Then configure the project so it is built on pull request
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_70.png)
 
-Finally take [.travis.yml](https://raw.githubusercontent.com/TouK/sputnik-test/master/.travis.yml), replace your api_key and add the file to your project root directory
+Finally add [.travis.yml](https://raw.githubusercontent.com/TouK/sputnik-test/master/.travis.yml) to your project root directory.
 
 #### CircleCI
 Make sure the projects that have been checked in Sputnik are also selected in Circle-CI:
