@@ -21,7 +21,7 @@ After you configure your project to use Sputnik and integrate it with your CI to
 ### Can Sputnik work without Travis or CircleCI?
 At this moment - no. We use these CI tools to build project and run tools on source and compiled files. There is a possibility that in the future Sputnik will be using its own building infrastructure.
 
-### Does Sputnik stores any repositories data?
+### Does Sputnik store any repositories data?
 Sputnik does not checkout your repositories. All data that is stored are information about builds and found violations which correspond to comments on pull requests from Sputnik.
 
 ### Does Sputnik support private GitHub repositories?
