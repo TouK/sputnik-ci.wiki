@@ -55,7 +55,7 @@ Finally add [circle.yml](https://raw.githubusercontent.com/TouK/sputnik-test/mas
 
 #### Select static analysis tools
 For a selected project you can choose tools that will be applied in the code analysis:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_03_3a_project_settings.png)
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_92.png)
 
 Build Project and read Sputnik report
 ---------------------------------------
