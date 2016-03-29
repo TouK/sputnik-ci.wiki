@@ -17,58 +17,58 @@ This tutorial shows how to configure and use Sputnik in a few simple steps.
 #### Login to Sputnik with GitHub account
 Go to http://sputnik.ci to log into Sputnik with GitHub account:
 
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-10.png)
+![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_10.png)
 
 #### Authorize Sputnik to use your GitHub account
 Sputnik reports analyses of code in GitHub, so it needs to have an access to your GitHub account:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-20.png)
+![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_15.png)
 
 #### Detect and select GitHub repositories
 Go to http://sputnik.ci/app, press Sync Repos to list your GitHub repositories. Then select projects you want to use Sputnik with:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-30.png)
+![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_20.png)
 
 ### Configure repository settings
 Once you choose a project you'll be asked to choose build tool, CI service and static analysis tools.
 #### Choose build tool
 Sputnik supports projects built with Maven or Gradle:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik-40.png)
+![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_25.png)
 
 #### Configure CI service
 ##### Travis-CI
 First, make sure the projects that have been checked in Sputnik are also selected in Travis-CI:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_60b.png)
+![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_30.png)
 
 Then configure the project so it is built on pull request:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_70.png)
+![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_35.png)
 
 Finally add [.travis.yml](https://raw.githubusercontent.com/TouK/sputnik-test/master/.travis.yml) to your project root directory.
 
 #### CircleCI
 Got to https://circleci.com/add-projects and make sure the projects that have been checked in Sputnik are also selected in Circle-CI:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_80.png)
+![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_40.png)
 
 Enable **Permissive building of fork pull requests**:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_90.png)
+![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_45.png)
 
 
 Finally add [circle.yml](https://raw.githubusercontent.com/TouK/sputnik-test/master/circle.yml) to your project root directory.
 
 #### Select static analysis tools
 For a selected project you can choose tools that will be applied in the code analysis:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_92.png)
+![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_50.png)
 
 Build Project and read Sputnik report
 ---------------------------------------
 On every pull-request Sputnik initiates analyses of code that has been changed since the previous build.
 Report of the analysis is available in Sputnik or in GitHub.
 If any Sputnik rule - i.e. Checkstyle, PMD, FindBugs, Scalastyle, CodeNarc etc. - is violated you should expect to see comments in GitHub:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_96.png)
+![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_55.png)
 and receive email notifications.
 
 When Sputnik does not detect any further violations you should expect to see summary:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_97.png)
+![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_60.png)
 
 All reports are also available in Sputnik:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_94.png) 
+![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_65.png) 
 
 
