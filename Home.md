@@ -48,7 +48,7 @@ Got to https://circleci.com/add-projects and make sure the projects that have be
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_80.png)
 
 Enable **Permissive building of fork pull requests** in CircleCI project settings (Tweaks --> Experimental Settings)
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_08_circleci_fork_pr_builds.png)
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_90.png)
 
 
 Finally add [circle.yml](https://raw.githubusercontent.com/TouK/sputnik-test/master/circle.yml) to your project root directory.
