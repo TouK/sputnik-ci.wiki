@@ -45,7 +45,7 @@ Finally add [.travis.yml](https://raw.githubusercontent.com/TouK/sputnik-test/ma
 
 #### CircleCI
 Make sure the projects that have been checked in Sputnik are also selected in Circle-CI:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_07_circleci_repos.png)
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_80.png)
 
 Enable **Permissive building of fork pull requests** in CircleCI project settings (Tweaks --> Experimental Settings)
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_08_circleci_fork_pr_builds.png)
