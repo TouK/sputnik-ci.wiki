@@ -68,7 +68,7 @@ You will be also shown a summary of Sputnik analysis:
 and receive email notifications.
 
 All reports are also available in Sputnik:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_build_report.png) 
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_94.png) 
 
 When Sputnik does not detect any further violations summary looks like this:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_github_report_test_ok.png)
