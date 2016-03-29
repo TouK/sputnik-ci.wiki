@@ -62,13 +62,13 @@ Build Project and read Sputnik report
 On every pull-request Sputnik initiates analyses of code that has been changed since the previous build.
 Report of the analysis is available in Sputnik or in GitHub.
 If any Sputnik rule - i.e. Checkstyle, PMD, FindBugs, Scalastyle, CodeNarc etc. - is violated you should expect to see comments in GitHub:
-6_sputnik_rules_violated_comment.png
-You will be also shown a summary of Sputnik analysis:
-6_sputnik_rules_violated_summary.png
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_96.png)
 and receive email notifications.
+
+When Sputnik does not detect any further violations summary looks like this:
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_github_report_test_ok.png)
 
 All reports are also available in Sputnik:
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_94.png) 
 
-When Sputnik does not detect any further violations summary looks like this:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_github_report_test_ok.png)
+
