@@ -36,7 +36,7 @@ Sputnik supports projects built with Maven or Gradle:
 #### Configure CI service
 ##### Travis-CI
 First, make sure the projects that have been checked in Sputnik are also selected in Travis-CI:
-![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_60.png)
+![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_60b.png)
 
 Then configure the project so it is built on pull request
 ![alt text](https://raw.githubusercontent.com/lordOfSputnik/sputnik-test/master/readme-resources/sputnik_06_travis_pull_request.png)
