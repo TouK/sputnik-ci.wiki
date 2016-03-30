@@ -53,7 +53,6 @@ On every pull-request Sputnik initiates analyses of code that has been changed s
 Report of the analysis is available in Sputnik or in GitHub.
 If any Sputnik rule - i.e. Checkstyle, PMD, FindBugs, Scalastyle, CodeNarc etc. - is violated you should expect to see comments in GitHub:
 ![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_55.png)
-and receive email notifications.
 
 All reports are also available in Sputnik:
 ![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_65.png) 
