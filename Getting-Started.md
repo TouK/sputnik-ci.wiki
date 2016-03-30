@@ -40,7 +40,7 @@ You can choose Travis-CI or CircleCI as your continuous integration service. You
 ![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_wizard_ci.png)
 
 #### Select static analysis tools
-For a selected project you can choose tools that will be applied in the code analysis:
+For a selected project you can choose tools that will be applied in the code analysis. You can check [CheckStyle](http://checkstyle.sourceforge.net), [PMD](https://pmd.github.io), [Findbugs](http://findbugs.sourceforge.net), [jslint](http://www.jslint.com/), [jshint](http://jshint.com/), [Scalastyle](http://www.scalastyle.org/), [Codenarc](http://codenarc.sourceforge.net/), [Sonar](http://www.sonarqube.org/):
 ![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_50.png)
 
 #### Get Badge Link
@@ -60,4 +60,3 @@ When Sputnik does not detect any further violations you should expect to see suc
 
 All reports are also available in Sputnik:
 ![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_65.png) 
-
