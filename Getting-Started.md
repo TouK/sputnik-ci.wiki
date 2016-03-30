@@ -36,7 +36,7 @@ Sputnik supports projects built with Maven or Gradle:
 ![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_25.png)
 
 #### Choose CI Service
-You can choose Travis-CI or CircleCI as your continuous integration service:
+You can choose Travis-CI or CircleCI as your continuous integration service. You''ll be given hints how to modify .travis.yml or circle.yml to launch Sputnik on pull request: 
 ![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_wizard_ci.png)
 
 #### Select static analysis tools
