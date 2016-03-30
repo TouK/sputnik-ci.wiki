@@ -6,6 +6,7 @@ This tutorial shows how to configure and use Sputnik in a few simple steps.
     * [Detect and select GitHub repositories](#detect-and-select-github-repositories)
   * [Configure repository settings] (#configure-repository-settings)
     * [Choose build tool](#choose-build-tool)
+    * [Choose CI Service](#choose-ci-service)
     * [Select static analysis tools](#select-static-analysis-tools)
     * [Get Badge Link](#get-badge-link)
   * [Build Project and read Sputnik report](#build-project-and-read-sputnik-report)
@@ -28,9 +29,14 @@ Go to http://sputnik.ci/app, press Sync Repos to list your GitHub repositories. 
 ### Configure repository settings
 Once you choose a project you'll be asked to follow the wizard that will help you to configure Sputnik settings
 ![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_wizard_intro.png)
+
 #### Choose build tool
 Sputnik supports projects built with Maven or Gradle:
 ![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_25.png)
+
+#### Choose CI Service
+You can choose Travis-CI or CircleCI as your continuous integration service:
+![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_wizard_ci.png)
 
 #### Select static analysis tools
 For a selected project you can choose tools that will be applied in the code analysis:
