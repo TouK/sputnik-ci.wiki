@@ -8,6 +8,7 @@ This tutorial shows how to configure and use Sputnik in a few simple steps.
     * [Choose build tool](#choose-build-tool)
     * [Select static analysis tools](#select-static-analysis-tools)
   * [Build Project and read Sputnik report](#build-project-and-read-sputnik-report)
+  * [CI service configuration](https://github.com/TouK/sputnik-ci/wiki/CI-service-configuration)
 
 ### Configure Sputnik with GitHub account
 
