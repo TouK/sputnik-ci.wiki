@@ -26,7 +26,8 @@ Go to http://sputnik.ci/app, press Sync Repos to list your GitHub repositories. 
 ![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_20.png)
 
 ### Configure repository settings
-Once you choose a project you'll be asked to choose build tool, CI service and static analysis tools.
+Once you choose a project you'll be asked to follow the wizard that will help you to configure Sputnik settings
+![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_wizard_intro.png)
 #### Choose build tool
 Sputnik supports projects built with Maven or Gradle:
 ![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_25.png)
