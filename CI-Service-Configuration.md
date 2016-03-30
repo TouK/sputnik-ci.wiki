@@ -1,4 +1,3 @@
-#### Configure CI service
 ##### Travis-CI
 First, make sure the projects that have been checked in Sputnik are also selected in Travis-CI:
 ![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_30.png)
