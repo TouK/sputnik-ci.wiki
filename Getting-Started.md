@@ -27,6 +27,8 @@ Go to http://sputnik.ci/app, press Sync Repos to list your GitHub repositories. 
 ![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_20.png)
 
 ### Configure repository settings
+You can configure your repository settings by pressing the button as shown below:
+![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_repos_settings_button.png)
 
 Once you choose a project you'll be asked to follow the wizard that will help you configure Sputnik settings:
 ![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_wizard_intro.png)
