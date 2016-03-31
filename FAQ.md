@@ -25,7 +25,7 @@ At this moment - no. We use these CI tools to build project and run tools on sou
 Sputnik does not checkout your repositories. All data that is stored are information about builds and found violations which correspond to comments on pull requests from Sputnik.
 
 ### Does Sputnik support private GitHub repositories?
-This feature is planned to be implemented in near future. Please contact with us if you need more information about it.
+This feature is planned to be implemented in near future. Please contact with us using form on Sputnik page if you need more information about it.
 
 ### Why there are repositories on my list which are not mine?
 Sputnik fetches information about all repositories that you can access. This means that Sputnik will work not only on your own repositories but also on repositories from organizations you belong to.
