@@ -35,7 +35,7 @@ Once you choose a project you'll be asked to follow a wizard that will help you 
 
 #### Choose build tool
 Sputnik supports projects built with Maven or Gradle:
-![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_25.png)
+![alt text](https://raw.githubusercontent.com/TouK/sputnik-ci/master/wiki-resources/sputnik_wizard_build.png)
 
 #### Choose CI Service
 You can choose Travis-CI or CircleCI as your continuous integration service. You''ll be given hints how to modify .travis.yml or circle.yml to launch Sputnik on pull request: 
