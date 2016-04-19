@@ -20,9 +20,9 @@ After you configure your project to use Sputnik and integrate it with your CI to
 
 ### Why do I need a pull request to get Sputnik report?
 We think that pull request workflow is great and you should use it in your project. However, there are plenty of other reasons:
-* **incremental code improvement** - you can use Sputnik to make your code better in small steps, starting right now, making use of [boy scout rule](http://programmer.97things.oreilly.com/wiki/index.php/The_Boy_Scout_Rule)
-* **good for legacy codebases** - you don't have to spend a lot of time improving your codebase to make a better "grade" from static analysis tools
-* pull request is a great place for discussion 
+* **incremental code improvement** - you can use Sputnik to make your code better in small steps, making use of [boy scout rule](http://programmer.97things.oreilly.com/wiki/index.php/The_Boy_Scout_Rule)
+* **good for legacy codebases** - you can start using Sputnik right now; we'll not rate current state of the code with any "grade"
+* pull request is a great place for discussion
 * this model also supports contributions to your project from other users' forks
 
 ### Can Sputnik work without Travis or CircleCI?
@@ -32,7 +32,7 @@ At this moment - no. We use these CI tools to build project and run tools on sou
 Sputnik does not checkout your repositories. All data that is stored are information about builds and found violations which correspond to comments on pull requests from Sputnik.
 
 ### Does Sputnik support private GitHub repositories?
-This feature is planned to be implemented in near future. Please contact with us using form on Sputnik page if you need more information about it.
+Yes. It's free of charge for now.
 
 ### Why there are repositories on my list which are not mine?
 Sputnik fetches information about all repositories that you can access. This means that Sputnik will work not only on your own repositories but also on repositories from organizations you belong to.
