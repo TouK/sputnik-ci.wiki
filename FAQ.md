@@ -21,7 +21,7 @@ After you configure your project to use Sputnik and integrate it with your CI to
 ### Why do I need a pull request to get Sputnik report?
 We think that pull request workflow is great and you should use it in your project. However, there are plenty of other reasons:
 * **incremental code improvement** - you can use Sputnik to make your code better in small steps, making use of [boy scout rule](http://programmer.97things.oreilly.com/wiki/index.php/The_Boy_Scout_Rule)
-* **good for legacy codebases** - you can start using Sputnik right now; we'll not rate current state of the code with any "grade"
+* **good for legacy codebases** - you can start using Sputnik right now; we'll not rate current state of your code with any "grade"
 * pull request is a great place for discussion
 * this model also supports contributions to your project from other users' forks
 
