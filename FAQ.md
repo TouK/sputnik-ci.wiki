@@ -18,6 +18,13 @@ Process is very simple. Firstly, you just need to sign in to Sputnik using your 
 ### How does review process look from further perspective?
 After you configure your project to use Sputnik and integrate it with your CI tools of choice, all you need to do is making a pull request to your repository. Sputnik runs its checkers on code from that pull request and makes review comments to your code. It also works when someone else is submitting pull request to your project.
 
+### Why do I need a pull request to get Sputnik report?
+We think that pull request workflow is great and you should use it in your project. However, there are plenty of other reasons:
+* **incremental code improvement** - you can use Sputnik to make your code better in small steps, starting right now, making use of [boy scout rule](http://programmer.97things.oreilly.com/wiki/index.php/The_Boy_Scout_Rule)
+* **good for legacy codebases** - you don't have to spend a lot of time improving your codebase to make a better "grade" from static analysis tools
+* pull request is a great place for discussion 
+* this model also supports contributions to your project from other users' forks
+
 ### Can Sputnik work without Travis or CircleCI?
 At this moment - no. We use these CI tools to build project and run tools on source and compiled files. There is a possibility that in the future Sputnik will be using its own building infrastructure.
 
